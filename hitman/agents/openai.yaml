@@ -1,0 +1,4 @@
+interface:
+  display_name: "HITMAN"
+  short_description: "Investigate. Prioritize. Target."
+  default_prompt: "Use $hitman to investigate my screening hits and prioritize validation candidates."
