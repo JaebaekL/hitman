@@ -1,4 +1,4 @@
-# HITMAN — portable Agent Skill
+# HITMAN
 
 **Hit Investigation, Triage, Mapping, Annotation & Nomination**
 
